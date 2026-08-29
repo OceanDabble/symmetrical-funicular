@@ -1,1 +1,3 @@
-## symmetrical-funicular
+## Calcy
+
+A calculator made with python.
